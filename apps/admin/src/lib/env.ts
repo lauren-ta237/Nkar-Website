@@ -1,9 +1,9 @@
-﻿import { z } from "zod";
+import { z } from "zod";
 
 const envSchema = z.object({
   ENV: z.enum(["development", "production", "test"]).default("development"),
   API_URL: z.string().default("http://localhost:8000"),
-  SITE_URL: z.string().optional().default("https://nkar-website.vercel.app"),
+  SITE_URL: z.string().optional().default("https://www.nkarwoolan.org"),
 });
 
 export const env = envSchema.parse({
